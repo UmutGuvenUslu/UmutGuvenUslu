@@ -14,31 +14,31 @@ Much of what I build lives in private repositories. The public ones here are mos
   <tbody>
     <tr>
       <td width="169"><b>Backend</b></td>
-      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,nodejs,rabbitmq&theme=dark" /><img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,rabbitmq&theme=light" width="188" alt="C#, .NET, Node.js, RabbitMQ" /></picture></td>
+      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cnodejs%2Crabbitmq&theme=dark" /><img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,rabbitmq&theme=light" width="188" alt="C#, .NET, Node.js, RabbitMQ" /></picture></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td width="169"><b>Data</b></td>
-      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&theme=light" width="188" alt="PostgreSQL, MongoDB, Redis, SQLite" /></picture></td>
+      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmongodb%2Credis%2Csqlite&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&theme=light" width="188" alt="PostgreSQL, MongoDB, Redis, SQLite" /></picture></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td width="169"><b>Web</b></td>
-      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,tailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=react,ts,js,tailwind&theme=light" width="188" alt="React, TypeScript, JavaScript, Tailwind CSS" /></picture></td>
+      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Ctailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=react,ts,js,tailwind&theme=light" width="188" alt="React, TypeScript, JavaScript, Tailwind CSS" /></picture></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td width="169"><b>Apps</b></td>
-      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,electron&theme=dark" /><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,electron&theme=light" width="188" alt="Flutter, Dart, Kotlin, Electron" /></picture></td>
+      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Ckotlin%2Celectron&theme=dark" /><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,electron&theme=light" width="188" alt="Flutter, Dart, Kotlin, Electron" /></picture></td>
     </tr>
   </tbody>
   <tbody>
     <tr>
       <td width="169"><b>Tools</b></td>
-      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,githubactions,cloudflare&theme=dark" /><img src="https://skillicons.dev/icons?i=docker,git,githubactions,cloudflare&theme=light" width="188" alt="Docker, Git, GitHub Actions, Cloudflare" /></picture></td>
+      <td width="677"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Ccloudflare&theme=dark" /><img src="https://skillicons.dev/icons?i=docker,git,githubactions,cloudflare&theme=light" width="188" alt="Docker, Git, GitHub Actions, Cloudflare" /></picture></td>
     </tr>
   </tbody>
 </table>
